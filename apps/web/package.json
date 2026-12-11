@@ -18,7 +18,7 @@
     "@wordflash/core": "workspace:*",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.0",
     "framer-motion": "14.3.0",
     "linkedom": "^0.18.13",
     "lucide-react": "^1.59.0",
